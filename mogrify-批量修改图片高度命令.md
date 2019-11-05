@@ -1,0 +1,1 @@
+`mogrify -resize x105 ./*`
